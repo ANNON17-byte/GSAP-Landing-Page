@@ -1,0 +1,152 @@
+body{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+.section1 
+{
+    height: 100vh;
+    width: 100vw;
+    background: white;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding: 0.5rem 2rem;
+    background: transparent;
+}
+#but
+{
+    border: 1px solid black;
+    background: white;
+    color: black;
+    height: 2rem;
+    width: 10rem;
+    border-radius: 10px;
+}
+.second
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+}
+.ri-shining-fill
+{
+    display: inline-block;
+    rotate: 45deg;
+}
+.center{
+     height: 86%;
+    width: 100%;
+    display: flex;
+    padding-left: 2rem;
+}
+.center1
+{
+    height: 100%;
+    width: 35%;
+
+}
+
+.center2 {
+    height: 100%;
+    width: 60%;
+    justify-content: center;
+    display: flex;
+    padding-top: 5rem;
+}
+.center1 h1{
+    padding-top: 2rem;
+    padding-bottom: 1rem;
+    font-size: 50px;
+    font-family: 'Times New Roman';
+}
+.center1 p{
+    font-size: 20px;
+    padding-bottom: 2rem;
+}
+.consult
+{
+    background-color: black;
+    color: white;
+    height: 3rem;
+    width: 10rem;
+    border-radius: 15px;
+    border: none;
+}
+.center2 img
+{
+    height: 25rem;
+    width: 30rem;
+}
+.section2 {
+    background: #f0f0f0;
+        background: white;
+}
+.part1
+{
+    display: flex;
+    padding-left: 2rem;
+
+}
+.part1 div{
+    height: 2.6rem;
+    width: 10rem;
+    background: greenyellow;
+    font-style: 'Times New Roman';
+    font-size: 30px;
+    justify-content: center;
+    display: flex;
+}
+.part1 p
+{
+    width: 40rem;
+    padding-left: 5rem;
+}
+.part2
+{
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+.card
+{
+    height: 20rem;
+    width: 15rem;
+    background: white;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 1rem;
+}   
+.card img
+{
+    height: 10rem;
+    width: 13rem;
+}
+.card h3
+{
+    font-family: 'Times New Roman';
+    font-size: 20px;
+    padding-top: 1rem;
+}
+.card p
+{
+    font-family: 'Times New Roman';
+    font-size: 15px;
+    padding-top: 0.5rem;
+}
+.section3
+{
+    background: #f0f0f0;
+        background: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 4rem;
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+}
